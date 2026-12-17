@@ -1,0 +1,5 @@
+name: "animated_short_film"
+title: "AI 动画短片一条龙"
+description: "要从一个想法做出完整动画短片（角色设定图、剧本、关键帧、分段提示词、生成、配音、剪辑成片）时使用；用户 的视频规矩优先，和已有视频技能重复处指向它们。"
+category: "Creative"
+include_in_prompt: true

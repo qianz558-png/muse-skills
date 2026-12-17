@@ -1,0 +1,5 @@
+name: "blender_3d"
+title: "Blender 3D 建模"
+description: "要用 Blender 建模、贴材质、做动画、渲染时使用。"
+category: "Work and knowledge"
+include_in_prompt: true
