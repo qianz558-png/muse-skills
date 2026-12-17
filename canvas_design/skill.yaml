@@ -1,0 +1,5 @@
+name: "canvas_design"
+title: "平面设计海报"
+description: "要做海报、宣传图、封面图并导出 PNG/PDF 时使用。"
+category: "Work and knowledge"
+include_in_prompt: true

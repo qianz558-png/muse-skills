@@ -1,0 +1,5 @@
+name: "character_designer"
+title: "角色设计"
+description: "设计新角色或给角色补表情表、三视图、年龄对照时使用；先定性格再定剪影和形状语言，定稿图存图库，用户 点头再进剧情；已定稿人物不改样。"
+category: "Creative"
+include_in_prompt: true

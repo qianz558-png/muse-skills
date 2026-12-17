@@ -1,0 +1,5 @@
+name: "grok_x_search"
+title: "用 Grok 搜 X"
+description: "要搜 X 上大家怎么说时使用，但需要 用户 有 SuperGrok/X 会员并亲自登录 Grok；未登录前用 x_reader。"
+category: "Work and knowledge"
+include_in_prompt: true

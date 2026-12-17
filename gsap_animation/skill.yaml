@@ -1,0 +1,5 @@
+name: "gsap_animation"
+title: "GSAP 动画"
+description: "要用 GSAP 做网页动画、时间轴、滚动动效时使用。"
+category: "Work and knowledge"
+include_in_prompt: true

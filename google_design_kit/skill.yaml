@@ -1,0 +1,5 @@
+name: "google_design_kit"
+title: "谷歌设计套件"
+description: "要新做网页或页面、定一套配色字体规范（DESIGN.md）、从喜欢的网页提取配色字体、把模糊的界面要求写成详细设计指令时使用；用户 定好的面板样式永远优先。"
+category: "Work and knowledge"
+include_in_prompt: true

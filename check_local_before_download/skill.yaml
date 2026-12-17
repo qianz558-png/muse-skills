@@ -1,0 +1,30 @@
+name: check_local_before_download
+title: 下载前先查本机已有的
+description: 下载或安装前先查本机已有的，并说清确切文件、任务和用途；装模型和依赖时先算下载总账、确认包名版本和 CPU 版，别误下大包或重复下。
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 46c0a16e
+  - 47ff0193
+  - dd426cff
+  - 9d49668e
+  - c3746ba8
+  - b1911373
+  - e5d66cfe
+  - e801e13a
+  - message:subagent-progress:01a27eef-f1f8-7cf6-8cd1-f62fbfab596f:completion:30e7da65-e505-489b-98ca-7abf57b4a8e4
+  - message:subagent-progress:01a27ef7-054c-768c-ab95-78aa48915a39:completion:5bbea341-eebe-4f1b-b190-0c93b68e7f53
+  - message:assistant-msg-efa3e150-0f86-d9fb-db5a-769b45fe00d2
+  - message:subagent-progress:ebea816c-cfdf-5504-b9ef-6a366b942aaf:completion-batch:8734686db1af4b63d203c6eb6b9fcbd24a889e7e7e5d5b
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, audited permission or download requests show no request for a network download before a local resource check, no user correction asking what file or task after a permission prompt, and no install that exceeds its stated download cap, pulls a GPU variant on a CPU-only machine, or re-downloads a model already on disk.
+    window_days: 30
+  needs_review: false
+  rationale: The 2026-12-06 model-download dispute shows a permission prompt surfaced with no model name, task or purpose (46c0a16e). The user asked what model and which task (47ff0193, dd426cff, 9d49668e) while the agent kept demanding yes or no and gave vague or wrong purposes (c3746ba8, b1911373). The agent attempted a network download despite a standing local whisper-small rule in AGENTS.md and later flip-flopped, drawing a threat to replace the agent (e5d66cfe, e801e13a). Skill search found no skill covering local-first download checks or naming the item before asking. This skill makes the agent check local resources first and state the exact item, task and purpose before requesting approval. Extended 2026-12-17 after three installs on 2026-12-16 wasted downloads the same way, with a wrong model path silently re-downloaded a duplicate 4.6MB model (message:subagent-progress:01a27eef-f1f8-7cf6-8cd1-f62fbfab596f:completion:30e7da65-e505-489b-98ca-7abf57b4a8e4), an OCR install picked the wrong package first, downloaded opencv twice and passed its 300MB cap, reported to the user only as a bit over (message:subagent-progress:01a27ef7-054c-768c-ab95-78aa48915a39:completion:5bbea341-eebe-4f1b-b190-0c93b68e7f53, message:assistant-msg-efa3e150-0f86-d9fb-db5a-769b45fe00d2), and a voice-clone install mistakenly pulled about 0.99GB of CUDA torch on a CPU-only machine before it was stopped and deleted (message:subagent-progress:ebea816c-cfdf-5504-b9ef-6a366b942aaf:completion-batch:8734686db1af4b63d203c6eb6b9fcbd24a889e7e7e5d5b). Skill search returned this skill as the match, so download budgeting and variant checks belong here rather than in a new install skill.
+  review_after: 2027-01-05T10:51:40.082687+00:00
+  reviewed_at: 2026-12-17T06:54:00+08:00
+  run_id: sirun_92f33e5951cb4db39fdd28417da4e477

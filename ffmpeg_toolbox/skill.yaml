@@ -1,0 +1,5 @@
+name: "ffmpeg_toolbox"
+title: "FFmpeg 剪辑工具箱"
+description: "要对视频/音频做裁切、拼接、横转竖、变速、压缩、配背景音乐、响度、按抖音等平台规格检查时使用；本机 41 个 FFmpeg 脚本，带自动核对。"
+category: "Work and knowledge"
+include_in_prompt: true

@@ -1,0 +1,46 @@
+name: explain_unfamiliar_muse_options
+title: 把不认识的选项和应用讲明白
+description: 用户看不懂 Muse 连接器、开发者选项或某个应用图标，或语音老断、平台登不上、问 VPN 推荐时使用，先查依据再用大白话讲清，不让他自己认名字，不让他关掉正在用的连接，并守住他当次定的免费等约束。
+category: Communication
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:01a274e5-d004-7d69-b144-e545862beb09
+  - message:assistant-msg-01a274e6-2c91-7f53-be20-f9629858edcf
+  - message:assistant-msg-01a274e6-64d5-710c-bcf3-fbd513786fc1
+  - message:01a274e6-c3bc-739a-bbe1-6262832da8c2
+  - message:assistant-msg-01a274e7-2195-701c-bdbb-dcfa994829d8
+  - message:01a274e7-7790-796f-8b51-d72b289c125b
+  - message:01a274e9-2da3-7821-bb81-6785e13d6a73
+  - message:assistant-msg-01a274e9-c98f-7819-83ca-a231db9e6cef
+  - message:01a274ea-0570-7c20-8ac0-1b267bf1969a
+  - message:01a274ea-5b3d-73ed-a2a9-32fcb9027044
+  - message:assistant-msg-01a274ea-4ca1-7e1b-9206-ff2e47df6e82
+  - message:assistant-msg-01a274ea-b9a7-7bdb-ac9b-06b185b2685b
+  - message:01a274ea-f6af-73b4-b64c-ff696cf17851
+  - message:01a27705-7177-788d-8a1c-254a9488a7c3
+  - message:01a27705-a505-7140-b57b-d816f7f75a86
+  - message:assistant-msg-01a27705-cb3f-70f9-83fa-9a20d3a3a08b
+  - message:01a27706-725f-7202-a7c8-67e1917fa102
+  - message:assistant-msg-01a27706-aad9-73ca-9f9c-6cae96c788f5
+  - message:01a27708-1915-7fa7-b226-c07002c72efa
+  - message:assistant-msg-01a27708-a029-7692-97c0-319d8971b66f
+  - message:01a27709-0049-75dd-bc83-cc813d4f6e95
+  - message:01a27709-51bb-70d5-8c70-649208d58dff
+  - message:assistant-msg-01a27f65-0e80-7a19-b5c6-8f0debb4d0b2
+  - message:assistant-msg-01a27f66-d849-7c03-a9ea-07077d6f06a7
+  - message:assistant-msg-01a27f6f-5a9e-7c10-92f9-9a7f04a89997
+  - message:assistant-msg-01a27f6f-969e-738e-9506-290846f32685
+  - message:01a27f6f-c674-72d4-94b8-f5b33cf36ec2
+  - message:01a27f70-32ac-7477-9622-6cae267f3720
+  - message:01a27f71-4bde-759c-b1fc-0a11eaa7d688
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, audited conversations where the user asks about unfamiliar Muse connectors, developer options or settings names, or says one will not connect or log in, show no generic phone-app troubleshooting before the connector doc or product docs are checked, no request for the user to read out or choose among names he said he does not recognize, no return to a corrected misheard term, and no invented no-account or guest-mode claim. Each named option gets a plain explanation of what it does, whether he needs it, and what happens if he ignores it, or an honest statement that the docs do not name it. Audited app-identification turns likewise show no guessed near-names, no bouncing identification back to a user who said he does not know the name, and no paid recommendation after a stated free or no-payment constraint, no advice to turn off the VPN or network path the user is currently reaching Muse through, no assertion that the platform is reachable without it after the user says otherwise, and a requested recommendation list present in the same reply rather than promised.
+    window_days: 30
+  needs_review: false
+  rationale: In the 2026-12-14 late call the user asked how to work the connectors and said some would not install (message:01a274e5-d004-7d69-b144-e545862beb09), named Outlook, then Facebook as not connecting, and the agent answered with generic phone-app advice about updating the app, permissions, battery saving and switching networks (message:assistant-msg-01a274e6-2c91-7f53-be20-f9629858edcf, message:assistant-msg-01a274e6-64d5-710c-bcf3-fbd513786fc1) without checking any connector doc, even though connector search returns Outlook Mail, Outlook Calendar, Facebook and Spotify docs. Asked what Spotify is for (message:01a274e6-c3bc-739a-bbe1-6262832da8c2) and whether it works without an account, the agent invented a guest mode (message:assistant-msg-01a274e7-2195-701c-bdbb-dcfa994829d8) and pushed registration after the user called it troublesome (message:01a274e7-7790-796f-8b51-d72b289c125b). On developer options the user said the first item was in the developer options (message:01a274e9-2da3-7821-bb81-6785e13d6a73), the agent kept returning to the misheard GPT (message:assistant-msg-01a274e9-c98f-7819-83ca-a231db9e6cef) until the user protested that the word was Git (message:01a274ea-0570-7c20-8ac0-1b267bf1969a), then said all four developer functions were unfamiliar to him (message:01a274ea-5b3d-73ed-a2a9-32fcb9027044). The agent still asked which one he wanted first (message:assistant-msg-01a274ea-4ca1-7e1b-9206-ff2e47df6e82) and then asked him to read a name aloud or tap and read the text (message:assistant-msg-01a274ea-b9a7-7bdb-ac9b-06b185b2685b), and he ended the topic with a stop signal (message:01a274ea-f6af-73b4-b64c-ff696cf17851). Skill search found no skill covering plain explanation of unfamiliar product options, and the shipped custom_connector_setup skill covers connecting an unbundled service rather than explaining existing entries. This skill makes the agent identify which layer the user is looking at, check the connector doc or product docs first, explain each option in plain words with whether he needs it, accept a corrected term at once, and never make him identify or choose among names he does not recognize. Extended 2026-12-16 after the 2026-12-15 morning call, where he asked for a VPN (message:01a27705-7177-788d-8a1c-254a9488a7c3) and then specified 不用充值 (message:01a27705-a505-7140-b57b-d816f7f75a86), the agent pivoted to paid services with an unverified local-test claim (message:assistant-msg-01a27705-cb3f-70f9-83fa-9a20d3a3a08b), guessed fox-named candidates and asked him for the name or icon (message:assistant-msg-01a27706-aad9-73ca-9f9c-6cae96c788f5), described his screenshot back instead of searching its name until he restated the ask (message:01a27708-1915-7fa7-b226-c07002c72efa), then told him to check app info on his phone (message:assistant-msg-01a27708-a029-7692-97c0-319d8971b66f), drawing 我要是有，我还问你吗 (message:01a27709-0049-75dd-bc83-cc813d4f6e95) and 不说一样 (message:01a27709-51bb-70d5-8c70-649208d58dff). Same mechanism as the connector case, so this skill now also covers identifying an unfamiliar app from what he shows and answering inside a stated constraint. Extended 2026-12-17 after the 2026-12-16 evening voice failures, where the agent twice told him to turn off his VPN (message:assistant-msg-01a27f65-0e80-7a19-b5c6-8f0debb4d0b2, message:assistant-msg-01a27f66-d849-7c03-a9ea-07077d6f06a7), then asserted the platform works without a VPN and in China (message:assistant-msg-01a27f6f-5a9e-7c10-92f9-9a7f04a89997, message:assistant-msg-01a27f6f-969e-738e-9506-290846f32685) until he corrected it with the fact that without a VPN he cannot open anything at all (message:01a27f6f-c674-72d4-94b8-f5b33cf36ec2). Asked for VPN recommendations he had to demand the list instead of talk (message:01a27f70-32ac-7477-9622-6cae267f3720) and then ask where it had gone (message:01a27f71-4bde-759c-b1fc-0a11eaa7d688). Skill search returned this skill as the match, so connectivity troubleshooting that must not sever his only access path is folded in here.
+  review_after: 2027-01-14T06:52:00+08:00
+  reviewed_at: 2026-12-17T06:54:00+08:00

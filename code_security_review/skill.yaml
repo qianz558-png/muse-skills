@@ -1,0 +1,5 @@
+name: "code_security_review"
+title: "代码安全检查"
+description: "用户 要查代码有没有安全漏洞、要安全修复建议，或要分析一个项目/装进来的仓库可能被怎么攻击（威胁分析）时使用；也可在装外来工具前查它的代码。"
+category: "Work and knowledge"
+include_in_prompt: true

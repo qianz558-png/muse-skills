@@ -1,0 +1,5 @@
+name: "deai_writing"
+title: "去 AI 味写作"
+description: "写或改剧本、分镜台词、抖音标题简介等中文稿子，要读起来像人写的、去掉 AI 腔时使用；先学 用户 自己的口吻，再按清单改，最后校对错字病句。"
+category: "Work and knowledge"
+include_in_prompt: true
