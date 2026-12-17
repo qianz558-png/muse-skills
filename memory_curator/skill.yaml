@@ -1,0 +1,5 @@
+name: "memory_curator"
+title: "记忆整理方法参考"
+description: "用户 说记忆乱、要整理归类、清理过时记忆时使用；只作方法参考，改动前必须先问 用户，系统管的记忆不碰。"
+category: "Work and knowledge"
+include_in_prompt: true

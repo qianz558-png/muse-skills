@@ -1,0 +1,5 @@
+name: "hyperframes_video"
+title: "HTML 动效视频"
+description: "要用网页代码（HTML＋GSAP）做动效片、字幕动画、片头、图文解说视频并渲染成 MP4 时使用；本机渲染，不花视频额度。"
+category: "Work and knowledge"
+include_in_prompt: true

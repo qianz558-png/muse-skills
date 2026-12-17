@@ -1,0 +1,22 @@
+name: match_user_reply_language
+title: 按用户语言回复
+description: 回复前核对语言与用户最新消息和长期偏好一致，尤其状态汇报和安装进度，语言不对先改再发。
+category: Communication
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - d5cbfdc7
+  - assistant-msg-298f0782
+  - 9123deda
+  - assistant-msg-ad3a8d76
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, audited replies to Chinese requests contain no English-only status or install report and no user correction asking to speak Chinese.
+    window_days: 30
+  needs_review: false
+  rationale: On 2026-12-13 the user asked in Chinese how installation was going (d5cbfdc7) and received an entirely English status report (assistant-msg-298f0782), then had to correct it with a request to speak Chinese (9123deda) before a Chinese resend (assistant-msg-ad3a8d76). This repeats despite the standing Chinese-only rule recorded 2026-12-06 in MEMORY.md, and skill search found no skill covering reply-language checks. Status and install reports are the trigger context, so this skill adds a procedural pre-send language check for exactly those replies rather than restating the preference.
+  review_after: 2027-01-12T10:50:20.020186+00:00
+  reviewed_at: 2026-12-13T10:50:20.020186+00:00
+  run_id: sirun_b86df40750ce4a5ca7842742955d1af2

@@ -1,0 +1,5 @@
+name: "image_tagging"
+title: "批量图片打标签"
+description: "要批量给很多图片打标签、分类（图里有什么）时使用；本机 CLIP 模型离线跑，给文件夹逐张输出标签和分数；只是分类打标签，不能细说画面内容，不识别人物身份。"
+category: "Work and knowledge"
+include_in_prompt: true

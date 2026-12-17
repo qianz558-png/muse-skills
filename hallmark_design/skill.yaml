@@ -1,0 +1,5 @@
+name: "hallmark_design"
+title: "页面去 AI 味设计（Hallmark）"
+description: "新做网页或页面、想让它看起来是设计出来而不是 AI 堆出来的时候使用；带离线检查脚本；用户 定好的面板样式永远优先。"
+category: "Creative"
+include_in_prompt: true

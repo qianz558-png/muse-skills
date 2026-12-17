@@ -1,0 +1,5 @@
+name: "modern_web_guidance"
+title: "现代网页写法指南"
+description: "写或改网页的弹窗、表格、表单、深色模式、滚动动画、页面切换、响应式、性能、无障碍时使用：先离线查谷歌 Chrome 团队的 215 篇现代写法指南再动手；用户 定好的面板样式永远优先。"
+category: "Work and knowledge"
+include_in_prompt: true

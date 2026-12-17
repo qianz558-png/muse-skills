@@ -1,0 +1,5 @@
+name: "image_prompting"
+title: "生图提示词写法"
+description: "要用 Muse 自带生图出封面、插图、背景图、转场素材、定妆照，或改图时只改一处不动别处时使用；只是写提示词的方法，不用 OpenAI 密钥。"
+category: "Work and knowledge"
+include_in_prompt: true

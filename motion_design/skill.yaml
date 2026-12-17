@@ -1,0 +1,5 @@
+name: "motion_design"
+title: "动效设计规则"
+description: "给 控制面板、示例 App 做动画、过渡、按钮反馈、加载效果，或定动画时长和缓动时使用；按情绪选节奏，进场减速、出场加速，出场时长取进场的六七成。"
+category: "Work and knowledge"
+include_in_prompt: true

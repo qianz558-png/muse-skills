@@ -1,0 +1,5 @@
+name: "jupyter_notebook"
+title: "数据分析笔记本"
+description: "要做 Jupyter 笔记本（.ipynb）——实验分析或分步教程——或把一段脚本整理成可重跑的分析笔记时使用；本机只能生成文件，没装 Jupyter 运行环境。"
+category: "Work and knowledge"
+include_in_prompt: true
