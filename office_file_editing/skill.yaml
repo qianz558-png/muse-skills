@@ -1,0 +1,5 @@
+name: "office_file_editing"
+title: "改用户自己的 Word、PPT、PDF 文件"
+description: "用户发来现成的 PPT、Word 或 PDF 要看全貌、加页、加批注、出干净稿或抽表格，而 Muse 自带文档技能没有现成脚本时使用。"
+category: "Work and knowledge"
+include_in_prompt: true

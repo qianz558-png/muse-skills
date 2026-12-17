@@ -1,0 +1,5 @@
+name: "spreadsheet_pro"
+title: "表格公式与格式"
+description: "新建、修改、分析 xlsx/csv 表格时使用；openpyxl 保格式、pandas 做分析，改表不覆盖公式，交付前读回核对合计和关键数值。"
+category: "Work and knowledge"
+include_in_prompt: true

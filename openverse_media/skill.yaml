@@ -1,0 +1,5 @@
+name: "openverse_media"
+title: "免版权音效图片搜索（Openverse）"
+description: "要给视频、封面、面板找免版权音效、配乐片段或图片时使用；免密钥，每条带许可证和署名。"
+category: "Work and knowledge"
+include_in_prompt: true

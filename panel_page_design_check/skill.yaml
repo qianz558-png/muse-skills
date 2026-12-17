@@ -1,0 +1,5 @@
+name: "panel_page_design_check"
+title: "面板页面的设计和自查"
+description: "做或改 控制面板这类 Muse 页面的界面，或交付前要在手机和电脑尺寸上截图、抓报错、查溢出时使用。"
+category: "Work and knowledge"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "panel_self_check"
+title: "控制面板逐项自检"
+description: "改完 控制面板后，在本机按手机和电脑宽度逐项点开每个功能，截图、数可见字数、记报错，出中文报告，作为说做完之前的凭证。"
+category: "Work and knowledge"
+include_in_prompt: true

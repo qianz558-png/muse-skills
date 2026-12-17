@@ -1,0 +1,5 @@
+name: "open_capture"
+title: "录屏演示视频"
+description: "要把网页或页面操作录成带放大、加速、字幕的演示视频，或做改版前后对比图/视频时使用；本机 Node＋ffmpeg。"
+category: "Work and knowledge"
+include_in_prompt: true

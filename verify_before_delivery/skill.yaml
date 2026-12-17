@@ -1,0 +1,35 @@
+name: verify_before_delivery
+title: 交付前自己实测
+description: 交付页面、文件或修好的视频前自己实测再说做完，修视频要查动作连贯、不能拿定格慢推重复镜头凑时长；给一批东西征求确认时，没给他看过的不能算他批准了。
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 686fa40a
+  - f6e6023a
+  - 10aec367
+  - a2e70316
+  - 793e117f
+  - 9f76306a
+  - c16e02e6
+  - 3395daee
+  - 97da8364
+  - message:01a274eb-2880-72d8-a4f8-9ec2d83e17eb
+  - message:assistant-msg-01a274eb-5f17-7455-b209-cc53f8a38542
+  - message:01a274ec-1463-7a46-aca1-71b43999bd49
+  - message:75a0aae5-7cb7-5bc0-9522-667409b736af
+  - message:01a27cad-d735-7d42-9d69-bc262201c679
+  - message:assistant-msg-5fdd11ed-8a6a-e4e5-8d1f-deb80155d8eb
+  - message:ac34c898-35fa-47bc-a8d1-2391453aa94c
+  - message:f0d8d507-d55a-4558-a9ca-069520863fec
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, audited evidence shows no user-reported case where a delivery was claimed done and then found cut off, unopenable or not yet live, no batch recorded or reported as approved on the strength of a summary acknowledgement for items the user had not seen, no repaired episode delivered as fixed while freeze frames, slow push-ins, repeated shots or a stretched runtime pad it out, and delivery-objective success rises versus the pre-install window.
+    window_days: 30
+  needs_review: false
+  rationale: The evidence shows repeated claimed-done panel deliveries followed by user-reported cut-off blocks and unopenable sections (686fa40a, f6e6023a, 10aec367, a2e70316), a qualified claim that every block opens (793e117f), false progress claims about an automatic midnight reset (9f76306a) and about 称骨 already being live (c16e02e6), and unverified capability claims about a direct home-device connection (3395daee) and on-device voice emotion detection (97da8364). No existing skill found by search covers checking a built artifact yourself and reporting only what was verified, so a single new skill targets the shared mechanism behind these failures. Extended 2026-12-15 after the user heard only a spoken summary of 40 Douyin titles (message:assistant-msg-01a274eb-5f17-7455-b209-cc53f8a38542), replied 就这样吧 (message:01a274ec-1463-7a46-aca1-71b43999bd49), and was told the 40 titles were thereby settled (message:75a0aae5-7cb7-5bc0-9522-667409b736af), so the skill now also records approval only at the scope actually given and never for unseen items. Extended 2026-12-17 after the 2026-12-16 episode repairs, where padding counted as repair, with episodes 20 and 21 kept visible freeze frames, episode 24 was stretched to about 108 seconds of main content by slowing and repeating shots, and regenerated shots brought new flaws such as a red swirl on a vest, sandals turned into boots and extra earrings, all reported under an all-fixed headline (message:assistant-msg-5fdd11ed-8a6a-e4e5-8d1f-deb80155d8eb). The user said the repeated rework was delaying his posting (message:01a27cad-d735-7d42-9d69-bc262201c679), listed seven episodes as still not fixed (message:ac34c898-35fa-47bc-a8d1-2391453aa94c) and ordered incoherent material deleted instead (message:f0d8d507-d55a-4558-a9ca-069520863fec). Skill search returned this skill and the unmanaged long_video_continuity, which covers generation continuity rather than delivery checking, so the media-repair check belongs here.
+  review_after: 2026-12-25T19:00:45.083144+00:00
+  reviewed_at: 2026-12-17T06:54:00+08:00
+  run_id: sirun_63a0787977504f51886ed65eaf7ea8ba

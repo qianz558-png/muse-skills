@@ -1,0 +1,32 @@
+name: wait_for_dictation_to_finish
+title: 等他说完再接
+description: 用户在通话或聊天里一句一句口述剧情、修改清单或一串要求，还没说完时使用，等他说完再一次复述完整范围，不逐句抢答、不提前总结或开工。
+category: Communication
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 3dd79fe2
+  - 42783c3e
+  - 9bcb7413
+  - 58e851ec
+  - 062c504e
+  - d1705929
+  - df288e09
+  - da38bc37
+  - message:b4d612af-de6d-46bf-8697-69785cc4a645
+  - message:01a27a18-e336-71ef-894d-a59bc3fab2dd
+  - message:assistant-msg-01a27a18-8b63-75ec-97da-caf50091f068
+  - message:01a27a1a-0002-709f-afdf-11386299ab3a
+  - message:assistant-msg-01a27a19-f51f-75ea-936b-6cc938f793a8
+  - message:01a27a1a-35e1-7daf-a0ca-cb9e0ec19474
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, audited dictation and fragmented voice-instruction turns show no assistant interjection, scope summary or work launch before the user signals completion, no invented plot term rejected by the user, and no ambiguous fragment turned into the opposite scope such as 先不动 after a fix list.
+    window_days: 30
+  needs_review: false
+  rationale: The Vol5 dictation on 2026-12-06 shows repeated interjections during fragmented dictation. The user enforced silence with messages telling the agent to shut up and wait until he finished (3dd79fe2, 42783c3e, 9bcb7413, 58e851ec, 062c504e), while the agent summarized early and invented forbidden terms such as chaos gods and ancient beings (d1705929, df288e09, da38bc37). Skill search found no skill covering fragmented dictation discipline. This skill refines verify_before_delivery by timing confirmation after dictation ends, and makes the agent stay silent until a completion signal, keep exact terms and recap only after completion. Extended 2026-12-16 after the 2026-12-15 evening call, where a fragmented fix list for episodes 18 to 28 (message:b4d612af-de6d-46bf-8697-69785cc4a645, message:01a27a18-e336-71ef-894d-a59bc3fab2dd) drew a reply to nearly every fragment, premature scope summaries (message:assistant-msg-01a27a18-8b63-75ec-97da-caf50091f068), and a garbled fragment (message:01a27a1a-0002-709f-afdf-11386299ab3a) flipped into 先不动 (message:assistant-msg-01a27a19-f51f-75ea-936b-6cc938f793a8), drawing the correction 改改的都改，什么叫不动啊 (message:01a27a1a-35e1-7daf-a0ca-cb9e0ec19474). The English plot-dictation description did not cover voice-call fix lists, so the trigger is now in Chinese and covers fragmented instructions, and an ambiguous fragment may never invert the scope already stated.
+  review_after: 2027-01-05T10:51:40.082687+00:00
+  reviewed_at: 2026-12-16T06:50:00+08:00
+  run_id: sirun_92f33e5951cb4db39fdd28417da4e477

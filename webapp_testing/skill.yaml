@@ -1,0 +1,5 @@
+name: "webapp_testing"
+title: "网页自动化测试"
+description: "要用 Playwright 在本机逐页点开网页、测功能、截图时使用；面板自检优先用 panel_self_check。"
+category: "Work and knowledge"
+include_in_prompt: true

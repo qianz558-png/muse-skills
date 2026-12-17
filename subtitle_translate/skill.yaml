@@ -1,0 +1,5 @@
+name: "subtitle_translate"
+title: "字幕翻译与烧录"
+description: "要把字幕翻成别的语言、按中文行宽重新断行、转成能烧进竖屏视频的 ASS 字幕时使用；翻译由我自己做，不调外部接口。"
+category: "Work and knowledge"
+include_in_prompt: true

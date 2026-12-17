@@ -1,0 +1,5 @@
+name: "ui_ux_rules"
+title: "界面设计规则库（离线查）"
+description: "改 控制面板、示例 App 等界面，或查文字重叠、按钮看不清、手机点不准、三维卡顿这类毛病时使用：本机离线查对比度、触控大小、间距、动画、三维性能等规则；用户 已定的样式永远优先。"
+category: "Work and knowledge"
+include_in_prompt: true

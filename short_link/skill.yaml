@@ -1,0 +1,5 @@
+name: "short_link"
+title: "短链接（is.gd）"
+description: "要把长网址变短、并想看点击次数时使用；少量用，是别人的网站。"
+category: "Work and knowledge"
+include_in_prompt: true

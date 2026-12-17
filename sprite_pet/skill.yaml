@@ -1,0 +1,5 @@
+name: "sprite_pet"
+title: "角色动作精灵图"
+description: "要把一个角色（Q版人物、吉祥物、头像）做成多动作的精灵图/动图（待机、跑、挥手、跳等），或把一组动作帧拼成整张图、出检查图和动图预览时使用；画图用 Muse 自带生图。"
+category: "Work and knowledge"
+include_in_prompt: true

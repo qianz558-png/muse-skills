@@ -1,0 +1,25 @@
+name: preserve_image_invariants
+title: Preserve Image Invariants While Editing
+description: Edit an image one change at a time while keeping the attributes the user locked, and switch strategy when repeated edits break them.
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 277b227f
+  - cc44390f
+  - 613a647f
+  - assistant-msg-5606a37f-0000-0000-0000-000000000000
+  - d1fd6f9c
+  - 4b1c2423
+  - 17b1bdc0
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, audited image-edit tasks show no user report that a locked attribute changed after two or more edits, and the median number of edits to an accepted version falls versus the pre-install window.
+    window_days: 30
+  needs_review: false
+  rationale: 'The 2026-12-02 image-edit sequence shows a distinct reusable failure: the user repeatedly required clothes, skin and hairstyle to stay identical while only the face changed (277b227f, cc44390f, 613a647f), and the assistant noted the tradeoff that editing the old base preserves clothes but fails the face while regenerating changes the face but breaks clothes (assistant-msg-5606a37f). The loop only resolved when the work switched strategy and deferred face tuning to the 3D model (d1fd6f9c). Skill search found no existing skill covering invariant-preserving iterative image edits. The existing verify_before_delivery skill covers checking built artifacts but not this edit-loop mechanism, and it is inside its measurement window so it is not re-proposed here. This new skill targets the shared mechanism: lock keep and change lists, edit one change per version from the last accepted base, check kept attributes each version, and switch strategy after two same-attribute failures instead of looping.'
+  review_after: 2027-01-01T10:50:21.760346+00:00
+  reviewed_at: 2026-12-02T10:50:21.760346+00:00
+  run_id: sirun_06711c0703464ba9962cb0b7ada0df91

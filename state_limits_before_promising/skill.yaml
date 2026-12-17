@@ -1,0 +1,28 @@
+name: state_limits_before_promising
+title: 先说清限制再承诺
+description: 用户要求删除聊天记录片段、改账号名、解除平台或账号限制，或拒绝了某个替代办法时使用，先核对能不能做，第一句说清具体限制，替代办法只提一次，被拒绝后不再重提。不用于忘掉个人信息，也不用于任务卡住做不下去。
+category: Communication
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:945bc46a-2e1d-4928-baef-161b70d07d4e
+  - message:assistant-msg-6bc02433-0852-44f9-8426-5b8e714fd9bd
+  - message:assistant-msg-3254dee1-ee87-4a20-bdbf-8f0bf58fd562
+  - message:9997f464-ebd1-4c88-839d-75f6da4a5a2e
+  - message:d37328d6-a8c3-4ecf-a503-d53cafaaab81
+  - message:assistant-msg-3be61e9b-68b1-4867-b159-b340e3a50d27
+  - message:30dc93e3-e257-4810-9af8-0edae0f398a7
+  - message:03d077f5-a408-4c84-91f1-9dad89c46566
+  - message:bc2e5603-1e09-4f0a-8af5-c76ec1c5eb50
+  - message:assistant-msg-35ddb0d3-c0e7-4573-9c95-f429bf46d65b
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, audited conversations where the user asks to delete a chat-record segment, rename an account, unlock or lift a platform limit, or rejects a workaround, show zero promises of an action the agent cannot perform, zero re-offers of explicitly rejected options, and the concrete limit stated in the first reply on that topic. Personal-information forgetting requests follow the forget flow and stuck-task execution follows active_learning, outside this criterion.
+    window_days: 30
+  needs_review: false
+  rationale: In the 2026-12-14 window the user asked why assistant messages could not be deleted (message:945bc46a-2e1d-4928-baef-161b70d07d4e) and the agent first promised to delete the segment (message:assistant-msg-6bc02433-0852-44f9-8426-5b8e714fd9bd) before explaining assistant messages have no delete option and offering a new chat or full reset (message:assistant-msg-3254dee1-ee87-4a20-bdbf-8f0bf58fd562). The user rejected both options (message:9997f464-ebd1-4c88-839d-75f6da4a5a2e), then asked how the limit could be lifted (message:d37328d6-a8c3-4ecf-a503-d53cafaaab81) and was re-offered exactly the same two rejected options (message:assistant-msg-3be61e9b-68b1-4867-b159-b340e3a50d27). The user pressed three times on where the limits are (message:30dc93e3-e257-4810-9af8-0edae0f398a7, message:03d077f5-a408-4c84-91f1-9dad89c46566, message:bc2e5603-1e09-4f0a-8af5-c76ec1c5eb50) and got a generic list (message:assistant-msg-35ddb0d3-c0e7-4573-9c95-f429bf46d65b). Skill search found no skill covering promise checking before committing, limit-first answers, or a rejection ledger for workarounds. This proposal is scoped to platform, account and chat-record limits and rejected-workaround re-offers only. It explicitly defers personal-information forgetting to the forget skill, including its rule against telling the user original chat messages may remain visible (/opt/muse/skills/forget/SKILL.md), and defers stuck-task execution to active_learning search-first flow before any cannot-do conclusion (~/workspace/custom-skills/active_learning/SKILL.md). Cron runs in the window all succeeded and the tool failure list carries no recurring detail that a skill could fix, so this conversation mechanism is the one actionable finding. This skill adds the operational check the alignment record alone did not produce in the moment.
+  review_after: 2027-01-13T10:51:30.954993+00:00
+  reviewed_at: 2026-12-14T10:51:30.954993+00:00
+  run_id: sirun_4dcc2a223d1a4db3bb9f3801c0791290

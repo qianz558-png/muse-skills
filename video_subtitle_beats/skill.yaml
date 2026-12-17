@@ -1,0 +1,5 @@
+name: "video_subtitle_beats"
+title: "逐句字幕、台词核对、节拍剪辑点"
+description: "《（示例项目）》等竖屏成片要加跟配音逐句出现的字幕、逐句核对台词时间、找配乐节拍当剪辑点、或给字卡和正片加淡入淡出转场时使用；全部本机离线，不花视频额度。"
+category: "Work and knowledge"
+include_in_prompt: true

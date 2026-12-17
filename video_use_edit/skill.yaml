@@ -1,0 +1,5 @@
+name: "video_use_edit"
+title: "按剪辑表剪片"
+description: "要把一堆素材按剪辑表（选段、调色、30毫秒音频淡入淡出、叠动画、最后上字幕）剪成一条片，或要看某段的画面条＋波形图找剪辑点时使用。"
+category: "Work and knowledge"
+include_in_prompt: true

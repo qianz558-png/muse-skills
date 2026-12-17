@@ -1,0 +1,5 @@
+name: "voice_clone_cpu"
+title: "本机声音克隆（irodori，日语）"
+description: "用户 主动要求用一段录音学出同一个声音、再用它念台词时使用；本机 CPU 运行不联网，目前只能念日语，中文念不准。"
+category: "Work and knowledge"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "voice_clone_zh"
+title: "本机中文声音克隆（VoxCPM-0.5B）"
+description: "用户 主动要求中文配音，或用一段经同意的参考录音克隆声音念中文台词时使用；VoxCPM-0.5B 本机 CPU 离线运行，不上传声音和文本，生成慢且吃内存。"
+category: "Work and knowledge"
+include_in_prompt: true

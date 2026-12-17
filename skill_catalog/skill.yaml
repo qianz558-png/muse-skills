@@ -1,0 +1,5 @@
+name: "skill_catalog"
+title: "技能索引查询"
+description: "现有技能里找不到对口的、准备说做不到或上网翻 GitHub 之前，或 用户 点名某个技能名时使用：本地搜 3461 条 awesome-muse-skills 索引（只有名称简介链接），查到再按老规矩判断要不要装。"
+category: "Work and knowledge"
+include_in_prompt: true
