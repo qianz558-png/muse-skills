@@ -1,0 +1,5 @@
+name: "yourself_skill"
+title: "自己.skill：做 用户 的数字分身"
+description: "用户 主动要求把他自己的说话方式、性格、经历做成分身技能时使用；不自动收集他的私人信息。"
+category: "Work and knowledge"
+include_in_prompt: true

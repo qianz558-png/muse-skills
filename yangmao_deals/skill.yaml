@@ -1,0 +1,5 @@
+name: "yangmao_deals"
+title: "自动化薅羊毛巡查"
+description: "用户 要薅羊毛、找免费福利、限免、免费 API/Token、免费 VPS/域名、话费流量银行立减金、购物神价优惠券、软件游戏限免兑换码，或要看《今日羊毛日报》、检查羊毛信息源时使用；本机采集脚本在 ~/workspace/yangmao/，只抓公开免登录源。"
+category: "Life"
+include_in_prompt: true

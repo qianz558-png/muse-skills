@@ -1,0 +1,5 @@
+name: "x_reader"
+title: "免登录读 X（推特）帖子"
+description: "用户发来 x.com / t.co 推特链接、要看帖子全文或评论、或想搜 X 上大家怎么说时使用；不用 X 账号和密钥，只读不发。"
+category: "Work and knowledge"
+include_in_prompt: true

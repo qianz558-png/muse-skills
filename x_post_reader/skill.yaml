@@ -1,0 +1,5 @@
+name: "x_post_reader"
+title: "X帖子阅读（备用）"
+description: "x_reader 读不到 X 帖子、回复、帖子串时的备用工具；免登录只读。"
+category: "Work and knowledge"
+include_in_prompt: true
