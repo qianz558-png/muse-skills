@@ -1,0 +1,5 @@
+name: "algorithmic_art"
+title: "生成式艺术"
+description: "要用 p5.js 代码画生成式艺术图案、粒子、流场，做封面或视频背景素材时使用。"
+category: "Work and knowledge"
+include_in_prompt: true

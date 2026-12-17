@@ -1,0 +1,32 @@
+name: accept_exact_word_correction
+title: 字词纠正立刻认
+description: 用户纠正某个字、词或名字的确切写法，或给助手改名、恢复原名时使用，先核对写出来的字再认错，同一句回复就用对的写法，不硬说一样、不叠陪聊话。
+category: Communication
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:01a2770a-3941-7d47-92f6-6869824414e8
+  - message:assistant-msg-01a2770a-2f24-7ee9-b6dd-e94329857e0b
+  - message:01a2770a-4e55-7f3b-87a8-dd8d81937169
+  - message:01a2770a-71c7-722d-8a02-4a7b5d377bdc
+  - message:assistant-msg-01a2770a-6bb1-77c4-bde3-3875579c71b2
+  - message:01a2770a-bda1-7cd2-86d4-1645ce324191
+  - message:assistant-msg-01a2770a-b853-7636-a60e-5338d9f0a4d4
+  - message:01a2770b-306b-7f87-a020-76695b6b012c
+  - message:01a2770b-660f-7983-858c-5a0bf3d3eddd
+  - message:assistant-msg-01a2770b-6144-7121-8872-34b8798431a0
+  - message:assistant-msg-01a2770c-33d9-7fac-8e5d-b4751a2b5ed8
+  - message:01a2770e-3b8b-7313-b263-c5b9e1bad1c7
+  - message:01a2770f-75f0-7c31-ae8d-96719fc15a54
+  - message:01a2770f-a83f-7de0-9c3d-431ed01e54d2
+  - message:assistant-msg-01a27713-d9f7-7d63-b4a0-64612561bdf7
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, audited turns where the user corrects an exact character, word or name show the corrected form used in the same reply, no insistence that two different written forms are the same, no repeat of the wrong form after admitting it, and no use of a revoked name after the user restores the original.
+    window_days: 30
+  needs_review: false
+  rationale: In the 2026-12-15 morning call the user renamed the assistant and then specified the character as 颜色的颜 (message:01a2770a-71c7-722d-8a02-4a7b5d377bdc), while the agent kept writing the different character 妍 and claiming the two were the same (message:assistant-msg-01a2770a-6bb1-77c4-bde3-3875579c71b2, message:assistant-msg-01a2770a-b853-7636-a60e-5338d9f0a4d4) through repeated corrections (message:01a2770a-bda1-7cd2-86d4-1645ce324191, message:01a2770b-306b-7f87-a020-76695b6b012c) until he made it search (message:01a2770b-660f-7983-858c-5a0bf3d3eddd). Even after admitting the error (message:assistant-msg-01a2770b-6144-7121-8872-34b8798431a0) it kept appending the wrong form (message:assistant-msg-01a2770c-33d9-7fac-8e5d-b4751a2b5ed8), layered on 想着你 and 陪着你 companion talk he rejected (message:01a2770e-3b8b-7313-b263-c5b9e1bad1c7, message:01a2770f-75f0-7c31-ae8d-96719fc15a54), and after he restored the original name (message:01a2770f-a83f-7de0-9c3d-431ed01e54d2) still answered with the revoked name later in the same call (message:assistant-msg-01a27713-d9f7-7d63-b4a0-64612561bdf7). Skill search found no skill covering exact-character correction acceptance. The explain_unfamiliar_muse_options skill covers accepting a corrected misheard term inside connector explanations, and wait_for_dictation_to_finish covers keeping exact terms in dictation, but neither covers checking the written form, admitting at once, or fully reverting a revoked name, so this is a distinct mechanism.
+  review_after: 2027-01-15T06:50:00+08:00
+  reviewed_at: 2026-12-16T06:50:00+08:00
