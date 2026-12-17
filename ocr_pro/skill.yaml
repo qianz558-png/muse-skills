@@ -1,0 +1,5 @@
+name: "ocr_pro"
+title: "图片文字识别"
+description: "从截图、扫描件、照片里提取文字时使用；先预处理再识别，关键数字名字对回原图逐字核对，看不清就标明不猜；本机无专用 OCR 引擎，批量扫描要装先问 用户。"
+category: "Work and knowledge"
+include_in_prompt: true

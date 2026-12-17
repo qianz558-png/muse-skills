@@ -1,0 +1,5 @@
+name: "muse_video_planning"
+title: "视频前期策划"
+description: "要给视频做前期策划——剧本、分镜宫格、美术方向、给视频模型的提示词时使用；不负责实际生成和剪辑。"
+category: "Work and knowledge"
+include_in_prompt: true
