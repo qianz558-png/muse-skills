@@ -1,0 +1,5 @@
+name: "anatomy_illustration"
+title: "机械等轴图解"
+description: "要把一台机器、装置或复杂系统画成精细的可交互等轴立体图（SVG，可选三维效果）时使用，如方舟反应炉、战甲部件图解。"
+category: "Work and knowledge"
+include_in_prompt: true

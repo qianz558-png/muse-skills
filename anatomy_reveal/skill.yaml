@@ -1,0 +1,5 @@
+name: "anatomy_reveal"
+title: "物件拆解动画"
+description: "要把一个实物（工具、乐器、兵器、法器等）按真实尺寸逐个零件建成等轴立体模型，做可转动、可拆开的交互页或拆解视频时使用。"
+category: "Work and knowledge"
+include_in_prompt: true
